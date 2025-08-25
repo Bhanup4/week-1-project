@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="intro">
+        <h1>Hotel Star Booking</h1>
+        <p><i>Welcome to Hotel Star! Enjoy your stay in our luxurious rooms with stunning views and amazing service</i>.</p>
+        </div>
+        <form id="booking">
+            <h2><b>Booking Form</b></h2>
+            <label for="stay">Booking date:</label>
+            <input type="date" id="stay" required></br>
+
+            <label for="leave">Booking end date:</label>
+            <input type="date" id="leave" required></br>
+
+            <label for="guests">No of guests:</label>
+            <input type="number" id="guests" min="1" max="4" required></br>
+
+            <label for="room">Select Room no:</label>
+            <select id="room" required>
+                <option value="" disabled selected>Select a room</option>
+            </select></br>
+
+            <button type="submit">Book now</button>
+        </form>
+        <script src="script.js"></script>
+    </body>
+</html>
